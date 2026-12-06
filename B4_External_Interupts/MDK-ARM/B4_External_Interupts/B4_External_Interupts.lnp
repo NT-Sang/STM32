@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"b4_external_interupts\startup_stm32f103xb.o"
+"b4_external_interupts\main.o"
+"b4_external_interupts\stm32f1xx_it.o"
+"b4_external_interupts\stm32f1xx_hal_msp.o"
+"b4_external_interupts\stm32f1xx_hal_gpio_ex.o"
+"b4_external_interupts\stm32f1xx_hal_tim.o"
+"b4_external_interupts\stm32f1xx_hal_tim_ex.o"
+"b4_external_interupts\stm32f1xx_hal.o"
+"b4_external_interupts\stm32f1xx_hal_rcc.o"
+"b4_external_interupts\stm32f1xx_hal_rcc_ex.o"
+"b4_external_interupts\stm32f1xx_hal_gpio.o"
+"b4_external_interupts\stm32f1xx_hal_dma.o"
+"b4_external_interupts\stm32f1xx_hal_cortex.o"
+"b4_external_interupts\stm32f1xx_hal_pwr.o"
+"b4_external_interupts\stm32f1xx_hal_flash.o"
+"b4_external_interupts\stm32f1xx_hal_flash_ex.o"
+"b4_external_interupts\stm32f1xx_hal_exti.o"
+"b4_external_interupts\system_stm32f1xx.o"
+--strict --scatter "B4_External_Interupts\B4_External_Interupts.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "B4_External_Interupts.map" -o B4_External_Interupts\B4_External_Interupts.axf

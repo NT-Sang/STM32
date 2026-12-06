@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"b9_adc_scan\startup_stm32f103xb.o"
+"b9_adc_scan\main.o"
+"b9_adc_scan\stm32f1xx_it.o"
+"b9_adc_scan\stm32f1xx_hal_msp.o"
+"b9_adc_scan\stm32f1xx_hal_gpio_ex.o"
+"b9_adc_scan\stm32f1xx_hal_adc.o"
+"b9_adc_scan\stm32f1xx_hal_adc_ex.o"
+"b9_adc_scan\stm32f1xx_hal.o"
+"b9_adc_scan\stm32f1xx_hal_rcc.o"
+"b9_adc_scan\stm32f1xx_hal_rcc_ex.o"
+"b9_adc_scan\stm32f1xx_hal_gpio.o"
+"b9_adc_scan\stm32f1xx_hal_dma.o"
+"b9_adc_scan\stm32f1xx_hal_cortex.o"
+"b9_adc_scan\stm32f1xx_hal_pwr.o"
+"b9_adc_scan\stm32f1xx_hal_flash.o"
+"b9_adc_scan\stm32f1xx_hal_flash_ex.o"
+"b9_adc_scan\stm32f1xx_hal_exti.o"
+"b9_adc_scan\stm32f1xx_hal_tim.o"
+"b9_adc_scan\stm32f1xx_hal_tim_ex.o"
+"b9_adc_scan\system_stm32f1xx.o"
+--strict --scatter "B9_ADC_Scan\B9_ADC_Scan.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "B9_ADC_Scan.map" -o B9_ADC_Scan\B9_ADC_Scan.axf

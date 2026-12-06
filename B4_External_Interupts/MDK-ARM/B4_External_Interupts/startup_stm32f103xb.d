@@ -1,0 +1,1 @@
+b4_external_interupts\startup_stm32f103xb.o: startup_stm32f103xb.s

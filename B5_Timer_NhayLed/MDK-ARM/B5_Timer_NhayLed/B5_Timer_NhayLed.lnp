@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"b5_timer_nhayled\startup_stm32f103xb.o"
+"b5_timer_nhayled\main.o"
+"b5_timer_nhayled\stm32f1xx_it.o"
+"b5_timer_nhayled\stm32f1xx_hal_msp.o"
+"b5_timer_nhayled\stm32f1xx_hal_gpio_ex.o"
+"b5_timer_nhayled\stm32f1xx_hal_tim.o"
+"b5_timer_nhayled\stm32f1xx_hal_tim_ex.o"
+"b5_timer_nhayled\stm32f1xx_hal.o"
+"b5_timer_nhayled\stm32f1xx_hal_rcc.o"
+"b5_timer_nhayled\stm32f1xx_hal_rcc_ex.o"
+"b5_timer_nhayled\stm32f1xx_hal_gpio.o"
+"b5_timer_nhayled\stm32f1xx_hal_dma.o"
+"b5_timer_nhayled\stm32f1xx_hal_cortex.o"
+"b5_timer_nhayled\stm32f1xx_hal_pwr.o"
+"b5_timer_nhayled\stm32f1xx_hal_flash.o"
+"b5_timer_nhayled\stm32f1xx_hal_flash_ex.o"
+"b5_timer_nhayled\stm32f1xx_hal_exti.o"
+"b5_timer_nhayled\system_stm32f1xx.o"
+--strict --scatter "B5_Timer_NhayLed\B5_Timer_NhayLed.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "B5_Timer_NhayLed.map" -o B5_Timer_NhayLed\B5_Timer_NhayLed.axf

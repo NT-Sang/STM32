@@ -1,0 +1,11 @@
+b11_uart_it_dma\arm_nntables.o: C:\Users\CaiWin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\NN\Source\NNSupportFunctions\arm_nntables.c
+b11_uart_it_dma\arm_nntables.o: C:\Users\CaiWin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\NN\Include\arm_nnsupportfunctions.h
+b11_uart_it_dma\arm_nntables.o: C:\Users\CaiWin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\DSP\Include\arm_math.h
+b11_uart_it_dma\arm_nntables.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+b11_uart_it_dma\arm_nntables.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+b11_uart_it_dma\arm_nntables.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+b11_uart_it_dma\arm_nntables.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+b11_uart_it_dma\arm_nntables.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+b11_uart_it_dma\arm_nntables.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+b11_uart_it_dma\arm_nntables.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+b11_uart_it_dma\arm_nntables.o: C:\Users\CaiWin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\DSP\Include\arm_common_tables.h

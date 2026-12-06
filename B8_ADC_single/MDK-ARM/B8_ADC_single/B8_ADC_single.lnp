@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"b8_adc_single\startup_stm32f103xb.o"
+"b8_adc_single\main.o"
+"b8_adc_single\stm32f1xx_it.o"
+"b8_adc_single\stm32f1xx_hal_msp.o"
+"b8_adc_single\stm32f1xx_hal_gpio_ex.o"
+"b8_adc_single\stm32f1xx_hal_adc.o"
+"b8_adc_single\stm32f1xx_hal_adc_ex.o"
+"b8_adc_single\stm32f1xx_hal.o"
+"b8_adc_single\stm32f1xx_hal_rcc.o"
+"b8_adc_single\stm32f1xx_hal_rcc_ex.o"
+"b8_adc_single\stm32f1xx_hal_gpio.o"
+"b8_adc_single\stm32f1xx_hal_dma.o"
+"b8_adc_single\stm32f1xx_hal_cortex.o"
+"b8_adc_single\stm32f1xx_hal_pwr.o"
+"b8_adc_single\stm32f1xx_hal_flash.o"
+"b8_adc_single\stm32f1xx_hal_flash_ex.o"
+"b8_adc_single\stm32f1xx_hal_exti.o"
+"b8_adc_single\stm32f1xx_hal_tim.o"
+"b8_adc_single\stm32f1xx_hal_tim_ex.o"
+"b8_adc_single\system_stm32f1xx.o"
+--strict --scatter "B8_ADC_single\B8_ADC_single.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "B8_ADC_single.map" -o B8_ADC_single\B8_ADC_single.axf

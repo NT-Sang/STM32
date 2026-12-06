@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"adcdac\startup_stm32f103xb.o"
+"adcdac\main.o"
+"adcdac\stm32f1xx_it.o"
+"adcdac\stm32f1xx_hal_msp.o"
+"adcdac\stm32f1xx_hal_gpio_ex.o"
+"adcdac\stm32f1xx_hal_adc.o"
+"adcdac\stm32f1xx_hal_adc_ex.o"
+"adcdac\stm32f1xx_hal.o"
+"adcdac\stm32f1xx_hal_rcc.o"
+"adcdac\stm32f1xx_hal_rcc_ex.o"
+"adcdac\stm32f1xx_hal_gpio.o"
+"adcdac\stm32f1xx_hal_dma.o"
+"adcdac\stm32f1xx_hal_cortex.o"
+"adcdac\stm32f1xx_hal_pwr.o"
+"adcdac\stm32f1xx_hal_flash.o"
+"adcdac\stm32f1xx_hal_flash_ex.o"
+"adcdac\stm32f1xx_hal_exti.o"
+"adcdac\stm32f1xx_hal_i2c.o"
+"adcdac\stm32f1xx_hal_tim.o"
+"adcdac\stm32f1xx_hal_tim_ex.o"
+"adcdac\system_stm32f1xx.o"
+--strict --scatter "adcdac\adcdac.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "adcdac.map" -o adcdac\adcdac.axf

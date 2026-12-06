@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"thu_pr1\startup_stm32f103xb.o"
+"thu_pr1\main.o"
+"thu_pr1\stm32f1xx_it.o"
+"thu_pr1\stm32f1xx_hal_msp.o"
+"thu_pr1\stm32f1xx_hal_gpio_ex.o"
+"thu_pr1\stm32f1xx_hal_adc.o"
+"thu_pr1\stm32f1xx_hal_adc_ex.o"
+"thu_pr1\stm32f1xx_hal.o"
+"thu_pr1\stm32f1xx_hal_rcc.o"
+"thu_pr1\stm32f1xx_hal_rcc_ex.o"
+"thu_pr1\stm32f1xx_hal_gpio.o"
+"thu_pr1\stm32f1xx_hal_dma.o"
+"thu_pr1\stm32f1xx_hal_cortex.o"
+"thu_pr1\stm32f1xx_hal_pwr.o"
+"thu_pr1\stm32f1xx_hal_flash.o"
+"thu_pr1\stm32f1xx_hal_flash_ex.o"
+"thu_pr1\stm32f1xx_hal_exti.o"
+"thu_pr1\stm32f1xx_hal_tim.o"
+"thu_pr1\stm32f1xx_hal_tim_ex.o"
+"thu_pr1\stm32f1xx_hal_uart.o"
+"thu_pr1\system_stm32f1xx.o"
+--strict --scatter "thu_pr1\thu_pr1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "thu_pr1.map" -o thu_pr1\thu_pr1.axf

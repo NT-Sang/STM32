@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"demodulation\startup_stm32f103xb.o"
+"demodulation\main.o"
+"demodulation\stm32f1xx_it.o"
+"demodulation\stm32f1xx_hal_msp.o"
+"demodulation\stm32f1xx_hal_gpio_ex.o"
+"demodulation\stm32f1xx_hal_adc.o"
+"demodulation\stm32f1xx_hal_adc_ex.o"
+"demodulation\stm32f1xx_hal.o"
+"demodulation\stm32f1xx_hal_rcc.o"
+"demodulation\stm32f1xx_hal_rcc_ex.o"
+"demodulation\stm32f1xx_hal_gpio.o"
+"demodulation\stm32f1xx_hal_dma.o"
+"demodulation\stm32f1xx_hal_cortex.o"
+"demodulation\stm32f1xx_hal_pwr.o"
+"demodulation\stm32f1xx_hal_flash.o"
+"demodulation\stm32f1xx_hal_flash_ex.o"
+"demodulation\stm32f1xx_hal_exti.o"
+"demodulation\stm32f1xx_hal_tim.o"
+"demodulation\stm32f1xx_hal_tim_ex.o"
+"demodulation\stm32f1xx_hal_uart.o"
+"demodulation\system_stm32f1xx.o"
+--strict --scatter "Demodulation\Demodulation.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Demodulation.map" -o Demodulation\Demodulation.axf

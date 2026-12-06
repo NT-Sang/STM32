@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"b12_spi\startup_stm32f103xb.o"
+"b12_spi\main.o"
+"b12_spi\stm32f1xx_it.o"
+"b12_spi\stm32f1xx_hal_msp.o"
+"b12_spi\stm32f1xx_hal_gpio_ex.o"
+"b12_spi\stm32f1xx_hal_spi.o"
+"b12_spi\stm32f1xx_hal.o"
+"b12_spi\stm32f1xx_hal_rcc.o"
+"b12_spi\stm32f1xx_hal_rcc_ex.o"
+"b12_spi\stm32f1xx_hal_gpio.o"
+"b12_spi\stm32f1xx_hal_dma.o"
+"b12_spi\stm32f1xx_hal_cortex.o"
+"b12_spi\stm32f1xx_hal_pwr.o"
+"b12_spi\stm32f1xx_hal_flash.o"
+"b12_spi\stm32f1xx_hal_flash_ex.o"
+"b12_spi\stm32f1xx_hal_exti.o"
+"b12_spi\stm32f1xx_hal_tim.o"
+"b12_spi\stm32f1xx_hal_tim_ex.o"
+"b12_spi\system_stm32f1xx.o"
+--strict --scatter "B12_SPI\B12_SPI.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "B12_SPI.map" -o B12_SPI\B12_SPI.axf

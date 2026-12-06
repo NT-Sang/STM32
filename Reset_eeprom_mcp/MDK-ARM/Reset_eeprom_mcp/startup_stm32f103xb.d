@@ -1,0 +1,1 @@
+reset_eeprom_mcp\startup_stm32f103xb.o: startup_stm32f103xb.s

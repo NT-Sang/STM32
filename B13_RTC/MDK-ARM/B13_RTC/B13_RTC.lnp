@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"b13_rtc\startup_stm32f103xb.o"
+"b13_rtc\main.o"
+"b13_rtc\stm32f1xx_it.o"
+"b13_rtc\stm32f1xx_hal_msp.o"
+"b13_rtc\stm32f1xx_hal_gpio_ex.o"
+"b13_rtc\stm32f1xx_hal_rtc.o"
+"b13_rtc\stm32f1xx_hal_rtc_ex.o"
+"b13_rtc\stm32f1xx_hal.o"
+"b13_rtc\stm32f1xx_hal_rcc.o"
+"b13_rtc\stm32f1xx_hal_rcc_ex.o"
+"b13_rtc\stm32f1xx_hal_gpio.o"
+"b13_rtc\stm32f1xx_hal_dma.o"
+"b13_rtc\stm32f1xx_hal_cortex.o"
+"b13_rtc\stm32f1xx_hal_pwr.o"
+"b13_rtc\stm32f1xx_hal_flash.o"
+"b13_rtc\stm32f1xx_hal_flash_ex.o"
+"b13_rtc\stm32f1xx_hal_exti.o"
+"b13_rtc\stm32f1xx_hal_tim.o"
+"b13_rtc\stm32f1xx_hal_tim_ex.o"
+"b13_rtc\system_stm32f1xx.o"
+--strict --scatter "B13_RTC\B13_RTC.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "B13_RTC.map" -o B13_RTC\B13_RTC.axf
